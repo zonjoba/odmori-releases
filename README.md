@@ -2,6 +2,10 @@
 
 Programski ZIP za nadogradnju nalazi se u [najnovijem izdanju](https://github.com/zonjoba/odmori-releases/releases/latest). Program provjerava ovaj kanal kroz karticu **Nadogradnje**.
 
+## 2.1.14
+
+Izbornici godina nude 2026–2046, uključujući obje godine.
+
 ## 2.1.13
 
 Brže pokretanje i promjena kartica. Preostali dani se osvježavaju poslije upisa odmora, prije otvaranja PDF-a.
